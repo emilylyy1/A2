@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+    <title>my website</title>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.0/buzz.min.js"></script>
+        
+        <style>
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding: 60px;
+            }
+        </style>
+    </head>
+
+
+
+    <body>
+        
+
+        <div class="row">
+            <div class="image-container"><img id="IC1" src="img/IC1.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC1.1.png';"
+            onmouseover= "this.src='img/IC1.2.png';"
+                />
+            </div>
+
+            <div class="image-container"><img id="IC2" src="img/IC2.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC2.1.png';"
+            onmouseover= "this.src='img/IC2.2.png';"
+                />
+            </div>
+            
+            <div class="image-container"><img id="IC3" src="img/IC3.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC3.1.png';"
+            onmouseover= "this.src='img/IC3.2.png';"
+                />
+            </div>     
+        </div>
+
+
+
+
+         <div class="row">
+            <div class="image-container"><img id="IC4" src="img/IC4.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC4.1.png';"
+            onmouseover= "this.src='img/IC4.2.png';"
+                />
+            </div>     
+            <div class="image-container"><img id="IC5" src="img/IC5.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC5.1.png';"
+            onmouseover= "this.src='img/IC5.2.png';"
+                />
+            </div> 
+            <div class="image-container"><img id="IC6" src="img/IC6.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC6.1.png';"
+            onmouseover= "this.src='img/IC6.2.png';"
+                />
+            </div>      
+        </div>
+
+
+
+
+
+        <div class="row">
+            <div class="image-container"><img id="IC7" src="img/IC7.1.png" height="200" width="200" 
+            onmouseout= "this.src='img/IC7.1.png';"
+            onmouseover= "this.src='img/IC7.2.png';"
+                />
+            </div>   
+            <div class="image-container"><img id="IC8" src="img/IC8.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC8.1.png';"
+            onmouseover= "this.src='img/IC8.2.png';"
+                />
+            </div> 
+            <div class="image-container"><img id="IC9" src="img/IC9.1.png" height="200" width="200"
+            onmouseout= "this.src='img/IC9.1.png';"
+            onmouseover= "this.src='img/IC9.2.png';"
+                />    
+        </div>
+        
+        <script>
+            var sound1 = new buzz.sound("sound/1.mp3");
+            var sound2 = new buzz.sound("sound/2.mp3");
+            var sound3 = new buzz.sound("sound/3.mp3");
+            var sound4 = new buzz.sound("sound/4.mp3");
+            var sound5 = new buzz.sound("sound/5.mp3");
+            var sound6 = new buzz.sound("sound/6.mp3");
+            var sound7 = new buzz.sound("sound/7.mp3");
+            var sound8 = new buzz.sound("sound/8.mp3");
+            var sound9 = new buzz.sound("sound/9.mp3");
+     
+            window.onload = function() {
+                document.getElementById('IC1').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('IC2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('IC3').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('IC4').addEventListener('click', function () {sound4.play(); });
+                document.getElementById('IC5').addEventListener('click', function () {sound5.play(); }); 
+                document.getElementById('IC6').addEventListener('click', function () {sound6.play(); }); 
+                document.getElementById('IC7').addEventListener('click', function () {sound7.play(); }); 
+                document.getElementById('IC8').addEventListener('click', function () {sound8.play(); }); 
+                document.getElementById('IC9').addEventListener('click', function () {sound9.play(); });
+            }  
+        </script>   
+        
+    </body>
+    
+</html>
